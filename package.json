@@ -1,0 +1,25 @@
+{
+  "name": "mimir",
+  "version": "0.1.0",
+  "description": "A local-first RAG CLI — query your docs through a local LLM. No cloud, no tokens.",
+  "type": "module",
+  "bin": {
+    "mimir": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "mimir": "tsx src/cli.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
